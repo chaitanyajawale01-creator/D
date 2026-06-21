@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Divya ❤️</title>
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#ff4d6d,#ff8fa3,#ffc2d1);
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+#start{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+button{
+padding:18px 35px;
+font-size:22px;
+border:none;
+border-radius:40px;
+cursor:pointer;
+}
+.gallery{display:flex;flex-wrap:wrap;justify-content:center;gap:15px;padding:20px}
+.gallery img{width:220px;height:320px;object-fit:cover;border-radius:20px}
+.card{max-width:900px;margin:auto;padding:25px;background:rgba(255,255,255,.15);border-radius:20px}
+.hidden{display:none}
+</style>
+</head>
+<body>
+
+<div id="start">
+<h1>❤️ A Special Surprise For Divya ❤️</h1>
+<h2>22 June 🎂</h2>
+<button onclick="openGift()">🎁 Open Your Surprise</button>
+</div>
+
+<div id="main" class="hidden">
+<audio id="music" autoplay loop>
+<source src="Lyrical___Tum_Ho_Toh_Song___Saiyaara___Ahaan,_Aneet___Vishal_Mishra,_Hansika_Pareek___Raj_Shekhar(128k).mp3" type="audio/mpeg">
+</audio>
+
+<h1>🎂 Happy Birthday Divya ❤️</h1>
+
+<div class="gallery">
+<img src="Screenshot_20260621_114326_Instagram.jpg">
+<img src="Screenshot_20260621_134658_Snapchat.jpg">
+<img src="Screenshot_20260621_114339_Instagram.jpg">
+<img src="Screenshot_20260621_143935_Instagram.jpg">
+</div>
+
+<div class="card">
+<h2>💌 From Chaitanya</h2>
+<p>
+Dear Divya,<br><br>
+Today is not just your birthday, it's the celebration of someone who makes life brighter with her smile.
+I wish you endless happiness, success, laughter and beautiful memories.
+May every dream you have come true and may your heart always stay full of joy.
+<br><br>
+Thank you for being so special. ❤️
+<br><br>
+Happy Birthday Divya 🎂✨<br>
+With Love,<br>
+Chaitanya ❤️
+</p>
+</div>
+</div>
+
+<script>
+function openGift(){
+document.getElementById('start').style.display='none';
+document.getElementById('main').classList.remove('hidden');
+document.getElementById('music').play();
+}
+</script>
+
+</body>
+</html>
